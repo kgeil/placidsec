@@ -1,0 +1,145 @@
+<!--
+  BLOG POST TEMPLATE (not published: the _templates folder is ignored by GitHub Pages).
+  To use: copy to the site root as e.g. ot-security-water-utilities.html, replace every double-brace PLACEHOLDER,
+  then add the post to blog.html (and its Blog JSON-LD) and sitemap.xml.
+  Keep title <= 62 chars and description <= 160 chars.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}} | Placid Security</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="https://placidsecurity.com/{{FILENAME}}.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Placid Security">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="https://placidsecurity.com/{{FILENAME}}.html">
+  <meta property="og:image" content="https://placidsecurity.com/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "{{TITLE}}",
+    "description": "{{DESCRIPTION}}",
+    "datePublished": "{{YYYY-MM-DD}}",
+    "image": "https://placidsecurity.com/assets/images/og-image.png",
+    "mainEntityOfPage": "https://placidsecurity.com/{{FILENAME}}.html",
+    "author": { "@type": "Person", "name": "Kevin T. Geil", "url": "https://placidsecurity.com/about.html" },
+    "publisher": { "@type": "Organization", "name": "Placid Security LLC", "url": "https://placidsecurity.com/",
+      "logo": { "@type": "ImageObject", "url": "https://placidsecurity.com/assets/images/logo-stacked-darkblue.png" } }
+  }
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" type="image/png" href="assets/images/logo-icon-darkblue-web.png">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L8BX655W50"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-L8BX655W50');
+</script>
+<style>
+.post-body { max-width: 760px; }
+.post-body p, .post-body li { line-height: 1.7; margin-bottom: 14px; }
+.post-body h3 { font-family: var(--font-display); color: var(--navy); font-size: 1.3rem; margin: 26px 0 8px; }
+.post-sign { margin-top: 22px; font-family: var(--font-display); font-weight: 700; color: var(--navy); }
+.post-sign span { font-family: var(--font-body); font-weight: 400; color: var(--text-muted); font-size: 0.9rem; }
+</style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <img src="assets/images/logo-horizontal-darkblue-web.png" alt="Placid Security">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="secure-grant.html">SECURE Grant</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="philosophy.html">Philosophy</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <h1>{{TITLE}}</h1>
+    <hr class="header-rule">
+  </header>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-label">{{MONTH YYYY}}</div>
+      <div class="section-body post-body">
+        <p>{{Opening paragraph: lead with the answer or the takeaway for the reader.}}</p>
+
+        <h3>{{Section heading phrased as a question or plain statement}}</h3>
+        <p>{{Body.}}</p>
+
+        <p class="post-sign">Kevin Geil <span>&nbsp;Placid Security LLC &middot; GSE #357, CISSP</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <h2>Questions about this?</h2>
+    <p>I'm happy to talk it through in plain language.</p>
+    <a href="contact.html" class="btn btn-primary">Schedule a Conversation</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <img src="assets/images/logo-stacked-darkblue-web.png" alt="Placid Security">
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="secure-grant.html">SECURE Grant</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="philosophy.html">Philosophy</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><a href="mailto:info@placidsecurity.com">info@placidsecurity.com</a></p>
+          <p><a href="tel:+15185242571">518.524.2571</a></p>
+          <p>Lake Placid, New York</p>
+          <p style="margin-top: 12px;"><a href="https://www.linkedin.com/in/kevin-geil" target="_blank" rel="noopener">LinkedIn &#8599;</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Placid Security. All rights reserved.</p>
+        <p class="footer-copy">Lake Placid, New York</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
